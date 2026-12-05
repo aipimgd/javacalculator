@@ -72,7 +72,7 @@ if(option == 4){
 
 // THERES MORE, BABY
 // this code right here will be a fucking mess its 1am right now
-        System.out.println("What more do you want to calculate? \n 1. Area of a Square \n 2. Circle Radius \n 3. Percentage (increase)");
+        System.out.println("What more do you want to calculate? \n 1. Area of a Square \n 2. Circle Radius \n 3. Percentage (increase) \n 4. Percentage (decrease)");
         int moreoptions = userInput.nextInt();
 
         if(moreoptions == 1){
@@ -90,7 +90,6 @@ if(option == 4){
         }
 //THERES WAY MORE
 if(moreoptions == 3){
-
     System.out.println("enter the value");
     double value = userInput.nextDouble();
 
@@ -99,8 +98,17 @@ if(moreoptions == 3){
 
     double resultpercentageadd = value * (1 + (percentage / 100.0));
 System.out.println("and the result is.... " + resultpercentageadd);
-
 }
+        if(moreoptions == 4){
+            System.out.println("enter the value");
+            double value = userInput.nextDouble();
+
+            System.out.println("enter the percentage");
+            double percentage = userInput.nextDouble();
+
+            double resultpercentagedecrease = value * (1 - (percentage / 100.0));
+            System.out.println("and the result is.... " + resultpercentagedecrease);
+        }
 
 
 userInput.close();
