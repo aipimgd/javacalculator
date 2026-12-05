@@ -75,14 +75,14 @@ if(option == 4){
 
         if(moreoptions == 1){
             System.out.println("enter the side of the square");
-                    int side = scanner.nextInt();
+            int side = scanner.nextInt();
             int squarearea = side * side;
-                    System.out.println("and the result is.... " + squarearea + ". impressive isnt it?");
+            System.out.println("and the result is.... " + squarearea + ". impressive isnt it?");
         }
         if(moreoptions == 2){
             System.out.print("Enter the circumference");
             double circumference = scanner.nextDouble();
-double radius = circumference / (2 * Math.PI);
+            double radius = circumference / (2 * Math.PI);
 
             System.out.println("and the result is.... " + radius + ". holy shit");
 
@@ -92,6 +92,6 @@ double radius = circumference / (2 * Math.PI);
 
 
 scanner.close();
-// i mean, if it works.....
+// i mean, if it works....
     }
 }
