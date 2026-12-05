@@ -72,7 +72,7 @@ if(option == 4){
 
 // THERES MORE, BABY
 // this code right here will be a fucking mess its 1am right now
-        System.out.println("What more do you want to calculate? \n 1. Area of a Square \n 2. Circle Radius \n 3. Percentage (increase) \n 4. Percentage (decrease)");
+        System.out.println("What more do you want to calculate? \n 1. Area of a Square \n 2. Circle Radius \n 3. Percentage (increase) \n 4. Percentage (decrease) \n 5. I WANT MORE"); //this line is getting bigger than it should
         int moreoptions = userInput.nextInt();
 
         if(moreoptions == 1){
@@ -110,6 +110,18 @@ System.out.println("and the result is.... " + resultpercentageadd);
             System.out.println("and the result is.... " + resultpercentagedecrease);
         }
 
+        // MOREEE
+        System.out.println("1. Celsius to Fahrenheit");
+
+        int iwantmoreoptions = userInput.nextInt();
+        if(iwantmoreoptions == 1){
+
+            System.out.println("Enter the Celsius value");
+            double celsius = userInput.nextDouble();
+
+double fahrenheitresult = (celsius * 1.8) + 32;
+System.out.println("the result is " + fahrenheitresult);
+        }
 
 userInput.close();
 // i mean, if it works....
