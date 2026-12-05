@@ -14,7 +14,7 @@ System.out.println(" __          __  _                                  _       
         "                                                                                                              ");
 
 
-System.out.println("What operator do you wanna use? \n 1. Addition \n 2. Subtraction \n 3. Multiplication \n 4. Division");
+System.out.println("What operator do you wanna use? \n 1. Addition \n 2. Subtraction \n 3. Multiplication \n 4. Division \n 5. Others");
 int option = scanner.nextInt();
 
 String firstval = "Enter the first value > ";
@@ -68,7 +68,30 @@ if(option == 4){
     int resultdivision = firstvaluedivision / secondvaluedivision;
     System.out.println("The result is " + resultdivision);
 }
+        // THERES MORE, BABY
+// this code right here will be a fucking mess its 1am right now
+        System.out.println("What more do you want to calculate? \n 1. Area of a Square \n 2. Circle Radius");
+        int moreoptions = scanner.nextInt();
+
+        if(moreoptions == 1){
+            System.out.println("enter the side of the square");
+                    int side = scanner.nextInt();
+            int squarearea = side * side;
+                    System.out.println("and the result is.... " + squarearea + ". impressive isnt it?");
+        }
+        if(moreoptions == 2){
+            System.out.print("Enter the circumference");
+            double circumference = scanner.nextDouble();
+double radius = circumference / (2 * Math.PI);
+
+            System.out.println("and the result is.... " + radius + ". holy shit");
+
+        }
+
+
+
 
 scanner.close();
+// i mean, if it works.....
     }
 }
