@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class Main {
 
     public static void main(String[] args){
-Scanner scanner = new Scanner(System.in);
+Scanner userInput = new Scanner(System.in);
 System.out.println(" __          __  _                                  _                   _                   _____      _      \n" +
         " \\ \\        / / | |                                | |                 | |                 / ____|    | |     \n" +
         "  \\ \\  /\\  / /__| | ___ ___  _ __ ___   ___        | |_ ___            | | __ ___   ____ _| |     __ _| | ___ \n" +
@@ -15,7 +15,7 @@ System.out.println(" __          __  _                                  _       
 
 
 System.out.println("What operator do you wanna use? \n 1. Addition \n 2. Subtraction \n 3. Multiplication \n 4. Division \n 5. Others");
-int option = scanner.nextInt();
+int option = userInput.nextInt();
 
 String firstval = "Enter the first value > ";
 String secondval = "Enter the second value > ";
@@ -24,10 +24,10 @@ String secondval = "Enter the second value > ";
 if(option == 1){
     System.out.println("---Addition--- \n");
     System.out.print(firstval);
-    int firstvalueaddition = scanner.nextInt();
+    int firstvalueaddition = userInput.nextInt();
 
     System.out.print("Enter the second value > ");
-    int secondvalueaddition = scanner.nextInt();
+    int secondvalueaddition = userInput.nextInt();
 
     int resultaddition = firstvalueaddition + secondvalueaddition;
     System.out.println("The result is " + resultaddition);
@@ -36,10 +36,10 @@ if(option == 1){
         if(option == 2){
             System.out.println("---Subtraction--- \n");
             System.out.print(firstval);
-            int firstvaluesubtraction = scanner.nextInt();
+            int firstvaluesubtraction = userInput.nextInt();
 
             System.out.print(secondval);
-            int secondvaluesubtraction = scanner.nextInt();
+            int secondvaluesubtraction = userInput.nextInt();
 
             int resultsubtraction = firstvaluesubtraction - secondvaluesubtraction;
             System.out.println("The result is " + resultsubtraction);
@@ -49,10 +49,10 @@ if(option == 1){
         if(option == 3){
             System.out.println("---Multiplication--- \n");
             System.out.print(firstval);
-            int firstvaluemultiplication = scanner.nextInt();
+            int firstvaluemultiplication = userInput.nextInt();
 
             System.out.print(secondval);
-            int secondvaluemultiplication = scanner.nextInt();
+            int secondvaluemultiplication = userInput.nextInt();
 
             int resultmultiplication = firstvaluemultiplication * secondvaluemultiplication;
             System.out.println("The result is " + resultmultiplication);
@@ -60,10 +60,10 @@ if(option == 1){
 if(option == 4){
     System.out.println("---Division--- \n");
     System.out.print(firstval);
-    int firstvaluedivision = scanner.nextInt();
+    int firstvaluedivision = userInput.nextInt();
 
     System.out.print(secondval);
-    int secondvaluedivision = scanner.nextInt();
+    int secondvaluedivision = userInput.nextInt();
 
     int resultdivision = firstvaluedivision / secondvaluedivision;
     System.out.println("The result is " + resultdivision);
@@ -72,28 +72,38 @@ if(option == 4){
 
 // THERES MORE, BABY
 // this code right here will be a fucking mess its 1am right now
-        System.out.println("What more do you want to calculate? \n 1. Area of a Square \n 2. Circle Radius");
-        int moreoptions = scanner.nextInt();
+        System.out.println("What more do you want to calculate? \n 1. Area of a Square \n 2. Circle Radius \n 3. Percentage (increase)");
+        int moreoptions = userInput.nextInt();
 
         if(moreoptions == 1){
             System.out.println("enter the side of the square");
-            int side = scanner.nextInt();
+            int side = userInput.nextInt();
             int squarearea = side * side;
             System.out.println("and the result is.... " + squarearea + ". impressive isnt it?");
         }
         if(moreoptions == 2){
             System.out.print("Enter the circumference");
-            double circumference = scanner.nextDouble();
+            double circumference = userInput.nextDouble();
             double radius = circumference / (2 * Math.PI);
 
             System.out.println("and the result is.... " + radius + ". holy shit");
-
         }
+//THERES WAY MORE
+if(moreoptions == 3){
+
+    System.out.println("enter the value");
+    double value = userInput.nextDouble();
+
+    System.out.println("enter the percentage");
+    double percentage = userInput.nextDouble();
+
+    double resultpercentageadd = value * (1 + (percentage / 100.0));
+System.out.println("and the result is.... " + resultpercentageadd);
+
+}
 
 
-
-
-scanner.close();
+userInput.close();
 // i mean, if it works....
     }
 }
