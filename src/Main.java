@@ -68,7 +68,9 @@ if(option == 4){
     int resultdivision = firstvaluedivision / secondvaluedivision;
     System.out.println("The result is " + resultdivision);
 }
-        // THERES MORE, BABY
+
+
+// THERES MORE, BABY
 // this code right here will be a fucking mess its 1am right now
         System.out.println("What more do you want to calculate? \n 1. Area of a Square \n 2. Circle Radius");
         int moreoptions = scanner.nextInt();
