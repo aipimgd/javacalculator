@@ -114,6 +114,7 @@ System.out.println("and the result is.... " + resultpercentageadd);
         // MOREEE
         System.out.println("1. Celsius to Fahrenheit \n 2. Fahrenheit to Celsius");
 
+
         int iwantmoreoptions = userInput.nextInt();
         if(iwantmoreoptions == 1){
 
@@ -130,10 +131,10 @@ System.out.println("the result is " + fahrenheitresult);
 
             double celsiusresult = (fahrenheit - 32) / 1.8;
             System.out.println("the result is " + celsiusresult);
-
         }
 
 userInput.close();
 // i mean, if it works....
+        // >_<
     }
 }
