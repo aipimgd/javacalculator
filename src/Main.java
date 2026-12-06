@@ -69,92 +69,89 @@ if(option == 4){
     int resultdivision = firstvaluedivision / secondvaluedivision;
     System.out.println("The result is " + resultdivision);
 }
+if(option == 5){
+    System.out.println("What more do you want to calculate? \n 1. Area of a Square \n 2. Circle Radius \n 3. Percentage (increase) \n 4. Percentage (decrease) \n 5. I WANT MORE"); //this line is getting bigger than it should
+    int moreoptions = userInput.nextInt();
 
+    if(moreoptions == 1){
+        System.out.println("enter the side of the square");
+        int side = userInput.nextInt();
+        int squarearea = side * side;
+        System.out.println("and the result is.... " + squarearea + ". impressive isnt it?");
+    }
+    if(moreoptions == 2){
+        System.out.print("Enter the circumference");
+        double circumference = userInput.nextDouble();
+        double radius = circumference / (2 * Math.PI);
 
-// THERES MORE, BABY
-// this code right here will be a fucking mess its 1am right now
-        System.out.println("What more do you want to calculate? \n 1. Area of a Square \n 2. Circle Radius \n 3. Percentage (increase) \n 4. Percentage (decrease) \n 5. I WANT MORE"); //this line is getting bigger than it should
-        int moreoptions = userInput.nextInt();
-
-        if(moreoptions == 1){
-            System.out.println("enter the side of the square");
-            int side = userInput.nextInt();
-            int squarearea = side * side;
-            System.out.println("and the result is.... " + squarearea + ". impressive isnt it?");
-        }
-        if(moreoptions == 2){
-            System.out.print("Enter the circumference");
-            double circumference = userInput.nextDouble();
-            double radius = circumference / (2 * Math.PI);
-
-            System.out.println("and the result is.... " + radius + ". holy shit");
-        }
+        System.out.println("and the result is.... " + radius + ". holy shit");
+    }
 //THERES WAY MORE
-if(moreoptions == 3){
-    System.out.println("enter the value");
-    double value = userInput.nextDouble();
+    if(moreoptions == 3){
+        System.out.println("enter the value");
+        double value = userInput.nextDouble();
 
-    System.out.println("enter the percentage");
-    double percentage = userInput.nextDouble();
+        System.out.println("enter the percentage");
+        double percentage = userInput.nextDouble();
 
-    double resultpercentageadd = value * (1 + (percentage / 100.0));
-System.out.println("and the result is.... " + resultpercentageadd);
-}
-        if(moreoptions == 4){
-            System.out.println("enter the value");
-            double value = userInput.nextDouble();
+        double resultpercentageadd = value * (1 + (percentage / 100.0));
+        System.out.println("and the result is.... " + resultpercentageadd);
+    }
+    if(moreoptions == 4){
+        System.out.println("enter the value");
+        double value = userInput.nextDouble();
 
-            System.out.println("enter the percentage");
-            double percentage = userInput.nextDouble();
+        System.out.println("enter the percentage");
+        double percentage = userInput.nextDouble();
 
-            double resultpercentagedecrease = value * (1 - (percentage / 100.0));
-            System.out.println("and the result is.... " + resultpercentagedecrease);
-        }
-
-        // MOREEE
-        System.out.println("1. Celsius to Fahrenheit \n 2. Fahrenheit to Celsius \n 3. Finances");
-
-
-        int iwantmoreoptions = userInput.nextInt();
-        if(iwantmoreoptions == 1){
-
-            System.out.println("Enter the Celsius value");
-            double celsius = userInput.nextDouble();
-
-double fahrenheitresult = (celsius * 1.8) + 32;
-System.out.println("the result is " + fahrenheitresult);
-        }
-        if(iwantmoreoptions == 2){
-
-            System.out.println("Enter the Fahrenheit value");
-            double fahrenheit = userInput.nextDouble();
-
-            double celsiusresult = (fahrenheit - 32) / 1.8;
-            System.out.println("the result is " + celsiusresult);
-        }
-if(iwantmoreoptions == 3){
-    System.out.println("1. Simple Interest");
-    int financeoptions = userInput.nextInt();
-
-    if(financeoptions == 1){
-
-        System.out.println("enter the principal");
-        double principal = userInput.nextDouble();
-
-        System.out.println("enter the rate");
-        double rate = userInput.nextDouble();
-
-        System.out.println("enter the time (years)");
-        double time = userInput.nextDouble();
-
-        double interest = principal * (rate / 100) * time;
-        double totalamountinterest = principal + interest;
-        System.out.println("the interest amount is " + interest);
-        System.out.println("the total amount is " + totalamountinterest);
+        double resultpercentagedecrease = value * (1 - (percentage / 100.0));
+        System.out.println("and the result is.... " + resultpercentagedecrease);
     }
 
-}
+    // MOREEE
+    System.out.println("1. Celsius to Fahrenheit \n 2. Fahrenheit to Celsius \n 3. Finances");
 
+
+    int iwantmoreoptions = userInput.nextInt();
+    if(iwantmoreoptions == 1){
+
+        System.out.println("Enter the Celsius value");
+        double celsius = userInput.nextDouble();
+
+        double fahrenheitresult = (celsius * 1.8) + 32;
+        System.out.println("the result is " + fahrenheitresult);
+    }
+    if(iwantmoreoptions == 2){
+
+        System.out.println("Enter the Fahrenheit value");
+        double fahrenheit = userInput.nextDouble();
+
+        double celsiusresult = (fahrenheit - 32) / 1.8;
+        System.out.println("the result is " + celsiusresult);
+    }
+    if(iwantmoreoptions == 3){
+        System.out.println("1. Simple Interest");
+        int financeoptions = userInput.nextInt();
+
+        if(financeoptions == 1){
+
+            System.out.println("enter the principal");
+            double principal = userInput.nextDouble();
+
+            System.out.println("enter the rate");
+            double rate = userInput.nextDouble();
+
+            System.out.println("enter the time (years)");
+            double time = userInput.nextDouble();
+
+            double interest = principal * (rate / 100) * time;
+            double totalamountinterest = principal + interest;
+            System.out.println("the interest amount is " + interest);
+            System.out.println("the total amount is " + totalamountinterest);
+        }
+
+    }
+}
 userInput.close();
 // i mean, if it works....
         // >_<
