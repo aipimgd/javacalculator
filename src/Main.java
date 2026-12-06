@@ -7,14 +7,14 @@ Scanner userInput = new Scanner(System.in);
 System.out.println(" __          __  _                                  _                   _                   _____      _      \n" +
         " \\ \\        / / | |                                | |                 | |                 / ____|    | |     \n" +
         "  \\ \\  /\\  / /__| | ___ ___  _ __ ___   ___        | |_ ___            | | __ ___   ____ _| |     __ _| | ___ \n" +
-        "   \\ \\/  \\/ / _ \\ |/ __/ _ \\| '_ ` _ \\ / _ \\       | __/ _ \\       _   | |/ _` \\ \\ / / _` | |    / _` | |/ __|\n" +
+        "   \\ \\/  \\/ / _ \\ |/ __m/ _ \\| '_ ` _ \\ / _ \\       | __/ _ \\       _   | |/ _` \\ \\ / / _` | |    / _` | |/ __|\n" +
         "    \\  /\\  /  __/ | (_| (_) | | | | | |  __/       | || (_) |     | |__| | (_| |\\ V / (_| | |___| (_| | | (__ \n" +
         "     \\/  \\/ \\___|_|\\___\\___/|_| |_| |_|\\___|        \\__\\___/       \\____/ \\__,_| \\_/ \\__,_|\\_____\\__,_|_|\\___|\n" +
         "                                                                                                              \n" +
         "                                                                                                              ");
 
 
-System.out.println("What operator do you wanna use? \n 1. Addition \n 2. Subtraction \n 3. Multiplication \n 4. Division \n 5. Others");
+System.out.println("What operator do you wanna use? \n 1. Addition \n 2. Subtraction \n 3. Multiplication \n 4. Division \n 5. Others \n 6 see FAQ");
 int option = userInput.nextInt();
 
 String firstval = "Enter the first value > ";
@@ -112,7 +112,7 @@ System.out.println("and the result is.... " + resultpercentageadd);
         }
 
         // MOREEE
-        System.out.println("1. Celsius to Fahrenheit \n 2. Fahrenheit to Celsius");
+        System.out.println("1. Celsius to Fahrenheit \n 2. Fahrenheit to Celsius \n 3. Finances");
 
 
         int iwantmoreoptions = userInput.nextInt();
@@ -132,6 +132,28 @@ System.out.println("the result is " + fahrenheitresult);
             double celsiusresult = (fahrenheit - 32) / 1.8;
             System.out.println("the result is " + celsiusresult);
         }
+if(iwantmoreoptions == 3){
+    System.out.println("1. Simple Interest");
+    int financeoptions = userInput.nextInt();
+
+    if(financeoptions == 1){
+
+        System.out.println("enter the principal");
+        double principal = userInput.nextDouble();
+
+        System.out.println("enter the rate");
+        double rate = userInput.nextDouble();
+
+        System.out.println("enter the time (years)");
+        double time = userInput.nextDouble();
+
+        double interest = principal * (rate / 100) * time;
+        double totalamountinterest = principal + interest;
+        System.out.println("the interest amount is " + interest);
+        System.out.println("the total amount is " + totalamountinterest);
+    }
+
+}
 
 userInput.close();
 // i mean, if it works....
