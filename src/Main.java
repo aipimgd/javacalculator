@@ -58,6 +58,7 @@ if(option == 1){
             System.out.println("The result is " + resultmultiplication);
         }
 if(option == 4){
+
     System.out.println("---Division--- \n");
     System.out.print(firstval);
     int firstvaluedivision = userInput.nextInt();
@@ -111,7 +112,7 @@ System.out.println("and the result is.... " + resultpercentageadd);
         }
 
         // MOREEE
-        System.out.println("1. Celsius to Fahrenheit");
+        System.out.println("1. Celsius to Fahrenheit \n 2. Fahrenheit to Celsius");
 
         int iwantmoreoptions = userInput.nextInt();
         if(iwantmoreoptions == 1){
@@ -121,6 +122,15 @@ System.out.println("and the result is.... " + resultpercentageadd);
 
 double fahrenheitresult = (celsius * 1.8) + 32;
 System.out.println("the result is " + fahrenheitresult);
+        }
+        if(iwantmoreoptions == 2){
+
+            System.out.println("Enter the Fahrenheit value");
+            double fahrenheit = userInput.nextDouble();
+
+            double celsiusresult = (fahrenheit - 32) / 1.8;
+            System.out.println("the result is " + celsiusresult);
+
         }
 
 userInput.close();
