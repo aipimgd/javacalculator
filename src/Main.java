@@ -15,7 +15,7 @@ System.out.println(" __          __  _                                  _       
         "                                                                                                              ");
 
 
-System.out.println("What operator do you wanna use? \n 1. Addition \n 2. Subtraction \n 3. Multiplication \n 4. Division \n 5. Others \n 6. Im feeling lucky");
+System.out.println("What operator do you wanna use? \n 1. Addition \n 2. Subtraction \n 3. Multiplication \n 4. Division \n 5. Others \n 6. Im feeling lucky \n 7. Even or Odd?");
 int option = userInput.nextInt();
 
 String firstval = "Enter the first value > ";
@@ -77,9 +77,20 @@ if(option == 6){
 
         System.out.println("You got PI!");
     }
+}
+if(option == 7){
+    System.out.println("Enter the number");
+    int evenorodd = userInput.nextInt();
 
+if(evenorodd % 2 == 0){
+System.out.println(evenorodd + " is even");
+}
+else{
+    System.out.println(evenorodd + " is odd");
 
 }
+}
+
 if(option == 5){
     System.out.println("What more do you want to calculate? \n 1. Area of a Square \n 2. Circle Radius \n 3. Percentage (increase) \n 4. Percentage (decrease) \n 5. I WANT MORE"); //this line is getting bigger than it should
     int moreoptions = userInput.nextInt();
