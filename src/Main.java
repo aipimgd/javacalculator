@@ -1,9 +1,10 @@
 import java.util.Scanner;
-
+import java.util.Random;
 public class Main {
 
     public static void main(String[] args){
 Scanner userInput = new Scanner(System.in);
+Random random = new Random();
 System.out.println(" __          __  _                                  _                   _                   _____      _      \n" +
         " \\ \\        / / | |                                | |                 | |                 / ____|    | |     \n" +
         "  \\ \\  /\\  / /__| | ___ ___  _ __ ___   ___        | |_ ___            | | __ ___   ____ _| |     __ _| | ___ \n" +
@@ -14,7 +15,7 @@ System.out.println(" __          __  _                                  _       
         "                                                                                                              ");
 
 
-System.out.println("What operator do you wanna use? \n 1. Addition \n 2. Subtraction \n 3. Multiplication \n 4. Division \n 5. Others \n 6 see FAQ");
+System.out.println("What operator do you wanna use? \n 1. Addition \n 2. Subtraction \n 3. Multiplication \n 4. Division \n 5. Others \n 6. Im feeling lucky");
 int option = userInput.nextInt();
 
 String firstval = "Enter the first value > ";
@@ -68,6 +69,16 @@ if(option == 4){
 
     int resultdivision = firstvaluedivision / secondvaluedivision;
     System.out.println("The result is " + resultdivision);
+}
+if(option == 6){
+    double randomoption = random.nextDouble(1, 999999999);
+    System.out.println("Today's number is " + randomoption);
+    if(randomoption == Math.PI){
+
+        System.out.println("You got PI!");
+    }
+
+
 }
 if(option == 5){
     System.out.println("What more do you want to calculate? \n 1. Area of a Square \n 2. Circle Radius \n 3. Percentage (increase) \n 4. Percentage (decrease) \n 5. I WANT MORE"); //this line is getting bigger than it should
